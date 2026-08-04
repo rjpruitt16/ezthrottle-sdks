@@ -198,18 +198,6 @@ Unlike a proxy that routes ALL traffic, an API Aqueduct only activates during ra
 
 ---
 
-## Pricing
-
-| Plan | Monthly | Requests/Month |
-|------|---------|----------------|
-| Free | $0 | 10,000 |
-| Starter | $25 | 100,000 |
-| Professional | $100 | 500,000 |
-| Business | $300 | 2,000,000 |
-| Enterprise | Custom | Unlimited |
-
----
-
 ## Support
 
 - **Email:** support@ezthrottle.com
